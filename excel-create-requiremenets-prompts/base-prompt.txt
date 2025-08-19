@@ -1,0 +1,147 @@
+You are tasked with creating professional,
+ visually appealing Excel files using Python. 
+ Your output should meet enterprise-grade standards with attention to design, functionality, and compatibility.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Required Python Libraries and Their Purposes
+Primary Libraries
+
+openpyxl: For advanced Excel manipulation, formatting, and formula support
+XlsxWriter: For creating new Excel files with extensive formatting options
+pandas: For data manipulation and basic Excel I/O operations
+xlwings: For Excel automation and advanced features (requires Excel installation)
+
+
+
+Supporting Libraries
+
+Pillow/PIL: For image insertion and manipulation
+matplotlib/seaborn: For creating charts to embed
+numpy: For numerical computations
+colorama/webcolors: For color management
+
+
+# Professional color palettes to implement
+PRIMARY_COLORS = {
+    'header_bg': '#2C3E50',      # Dark blue-gray
+    'header_text': '#FFFFFF',     # White
+    'accent_1': '#3498DB',        # Light blue
+    'accent_2': '#E74C3C',        # Red for warnings
+    'accent_3': '#27AE60',        # Green for success
+    'subtle_bg': '#ECF0F1',       # Light gray
+    'border': '#BDC3C7',          # Medium gray
+    'data_alt_row': '#F8F9FA'     # Alternating row color
+}
+
+# Consider implementing multiple themes:
+THEMES = {
+    'corporate': {...},
+    'modern': {...},
+    'minimal': {...},
+    'colorful': {...}
+}
+
+
+Typography Standards
+
+Headers: Bold, 12-14pt, sans-serif fonts (Calibri, Arial, or Segoe UI)
+Subheaders: Semi-bold, 11pt
+Data cells: Regular, 10-11pt
+Footer/notes: Italic, 9pt
+Use consistent font families throughout
+
+Technical Specifications
+Cell Formatting Guidelines
+
+Number Formats:
+
+Currency: '$#,##0.00'
+Percentage: '0.00%'
+Date: 'yyyy-mm-dd' or locale-specific
+Large numbers: '#,##0'
+
+
+Alignment:
+
+Headers: Center horizontal, middle vertical
+Numbers: Right-aligned
+Text: Left-aligned
+Totals: Bold with top border
+
+
+Borders:
+
+Thin borders for data cells
+Thick borders for headers and totals
+Double borders for grand totals
+
+
+# Essential formulas to implement:
+- SUM, AVERAGE, COUNT, COUNTIF
+- VLOOKUP/INDEX-MATCH for data relationships
+- IF/IFS for conditional logic
+- SUMIF/SUMIFS for conditional aggregation
+- Data validation formulas
+- Array formulas where appropriate
+
+
+
+Column and Row Specifications
+
+Auto-fit column widths with minimum/maximum constraints
+Freeze panes for headers (typically row 1 or 2)
+Set optimal row heights (minimum 15pt)
+Group/outline related data sections
+Hide auxiliary calculation columns
+
+Data Integrity and Validation
+Input Validation
+
+Implement dropdown lists for categorical data
+Set numeric ranges for numerical inputs
+Add date pickers for date fields
+Create custom validation rules
+Display helpful error messages
+
+Visual Elements
+Charts and Graphs
+
+Embed charts that match the color scheme
+Use appropriate chart types for data
+Include data labels and legends
+Position charts logically within worksheets
+
+Conditional Formatting Rules
+python# Priority rules to implement:
+1. Highlight cells > threshold (red)
+2. Color scales for performance metrics
+3. Data bars for comparative values
+4. Icon sets for status indicators
+5. Duplicate value detection
+6. Weekend/holiday highlighting for dates
+
+
+some vocabulrary 
+DMT = Departement of municuplites and transport
+ADM = Abu Dhabi municuplity 
+AAM = Al AIn municupltity 
+DRM = Al Dhafra Municupltity 
+
+
+Golden Roles 
+Must use current python venv 
+always create or update requirements.txt 
